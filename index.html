@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Level Up Daily</title>
+  <!-- ฟอนต์สวยๆ แบบ iOS -->
+  <link href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ธีมมืดหรู สไตล์ iOS Dark Mode */
+    :root {
+      --bg: #000000;
+      --surface: #1C1C1E;
+      --surface-light: #2C2C2E;
+      --text: #FFFFFF;
+      --text-secondary: #8E8E93;
+      --accent: #0A84FF; /* สีฟ้า iOS */
+      --accent-glow: rgba(10, 132, 255, 0.3);
+      --success: #30D158;
+      --danger: #FF453A;
+      --category-health: #FF9500;
+      --category-work: #BF5AF2;
+      --category-learning: #64D2FF;
+      --category-mind: #FF375F;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: env(safe-area-inset-top) 20px env(safe-area-inset-bottom);
+      overflow-x: hidden;
+    }
+    
+    /* เอฟเฟกต์พื้นหลังแบบ Luxury Dark */
+    body::before {
+      content: '';
+      position: fixed;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle at 50% 0%, #1a1a2e 0%, #000 70%);
+      z-index: -1;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- ส่วนต่างๆ จะใส่ตรงนี้ -->
+  <script src="app.js"></script>
+</body>
+</html>
